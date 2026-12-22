@@ -58,50 +58,66 @@
     ]
   },
   {
-  "id": 7,
-  "title": "TV Seasons Type Safety & TMDB Compatibility Fix",
-  "category": "improvement",
-  "date": "2026-11-22",
-  "description": "Fixed a TypeScript compatibility issue between TMDB season summaries and the TVSeasons component. Introduced a dedicated TmdbSeasonInput structural type in TVSeasons.logic.ts, allowing TMDB season data to be accepted without requiring an incompatible string index signature. Preserved compatibility with existing MediaRecord data and retained the existing season and episode handling logic.",
-  "version": "2.2.1",
-  "images": []
-},
+    "id": 7,
+    "title": "TV Seasons Type Safety & TMDB Compatibility Fix",
+    "category": "improvement",
+    "date": "2026-11-22",
+    "description": "Fixed a TypeScript compatibility issue between TMDB season summaries and the TVSeasons component. Introduced a dedicated TmdbSeasonInput structural type in TVSeasons.logic.ts, allowing TMDB season data to be accepted without requiring an incompatible string index signature. Preserved compatibility with existing MediaRecord data and retained the existing season and episode handling logic.",
+    "version": "2.2.1",
+    "images": []
+  },
   {
-  "id": 8,
-  "title": "Episode & Season Watch Tracking Improvements",
-  "category": "feature",
-  "date": "2026-11-22",
-  "description": "Added the ability to mark individual episodes as watched and mark an entire season as watched. Introduced new API routes to support watch-status updates and refined the database handling logic to efficiently process large entries, improving reliability and performance when working with extensive watch-history data.",
-  "version": "2.3.0",
-  "images": [
-    "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGFsNWp1NTdtMnZkajh4cjZicmtwZGY2c2JuaTB1djV5amw3d2psbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/8JCIWBz8oRRLZmZhNn/giphy.gif"
-  ]
-},
+    "id": 8,
+    "title": "Episode & Season Watch Tracking Improvements",
+    "category": "feature",
+    "date": "2026-11-22",
+    "description": "Added the ability to mark individual episodes as watched and mark an entire season as watched. Introduced new API routes to support watch-status updates and refined the database handling logic to efficiently process large entries, improving reliability and performance when working with extensive watch-history data.",
+    "version": "2.3.0",
+    "images": [
+      "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGFsNWp1NTdtMnZkajh4cjZicmtwZGY2c2JuaTB1djV5amw3d2psbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/8JCIWBz8oRRLZmZhNn/giphy.gif"
+    ]
+  },
   {
-  "id": 9,
-  "title": "Watchlist & Continue Watching Metadata Cache Improvements",
-  "category": "improvement",
-  "date": "2026-11-24",
-  "description": "Refined the metadata enrichment and caching logic for Continue Watching and Watchlist entries. Improved cache handling to prioritize items displayed in the UI, ensuring visible entries receive metadata enrichment and are stored for faster subsequent loading. Optimized cache management to improve consistency and reduce unnecessary metadata requests.",
-  "version": "2.3.1",
-  "images": []
-},
-    {
-  "id": 10,
-  "title": "Removed Personalized Feed and Optimized the site",
-  "category": "improvement",
-  "date": "2026-11-24",
-  "description": "The feature of Personalized Feed is removed. Few redundant variables too were removed from the site and logic was fine tuned to improve performance and stability.",
-  "version": "2.3.2",
-  "images": [ "https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjNwa2c0cmtlajFwd3NvaTdzaHMxNmJqYWJwNXRocnhtNjhienhiZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2VV9jJyEukCtXVjCCp/giphy.gif" ]
-},
+    "id": 9,
+    "title": "Watchlist & Continue Watching Metadata Cache Improvements",
+    "category": "improvement",
+    "date": "2026-11-24",
+    "description": "Refined the metadata enrichment and caching logic for Continue Watching and Watchlist entries. Improved cache handling to prioritize items displayed in the UI, ensuring visible entries receive metadata enrichment and are stored for faster subsequent loading. Optimized cache management to improve consistency and reduce unnecessary metadata requests.",
+    "version": "2.3.1",
+    "images": []
+  },
   {
-  "id":11,
-  "title": "Minor improvement",
-  "category": "improvement",
-  "date": "2026-11-28",
-  "description": "Reduced overlays on episodes and season cards and improved image rendering and use of wsrv.nl encouraged more",
-  "version": "2.3.3",
-  "images": [ "https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MWp3bWx4YnRrNDY2YjBwaW5mbDZtNnRtcGo4YzBvYXB1ZmNqNjBlbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Fr4YbVr19VpTPrn3bM/200.webp" ]
+    "id": 10,
+    "title": "Removed Personalized Feed and Optimized the Site",
+    "category": "improvement",
+    "date": "2026-11-24",
+    "description": "Removed the Personalized Feed feature along with redundant variables and unnecessary logic. Fine-tuned existing functionality to improve overall performance and stability.",
+    "version": "2.3.2",
+    "images": [
+      "https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjNwa2c0cmtlajFwd3NvaTdzaHMxNmJqYWJwNXRocnhtNjhienhiZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2VV9jJyEukCtXVjCCp/giphy.gif"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Minor UI & Image Rendering Improvements",
+    "category": "improvement",
+    "date": "2026-11-28",
+    "description": "Reduced overlays on episode and season cards, refined image rendering, and increased the use of wsrv.nl for more efficient image delivery.",
+    "version": "2.3.3",
+    "images": [
+      "https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MWp3bWx4YnRrNDY2YjBwaW5mbDZtNnRtcGo4YzBvYXB1ZmNqNjBlbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Fr4YbVr19VpTPrn3bM/200.webp"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Media Cards, Library Layout & UI Refinements",
+    "category": "improvement",
+    "date": "2026-12-22",
+    "description": "Refined the MediaCard and Recommendations interfaces by removing unnecessary borders and decorative title icons. Fixed clipped genre tags and recently added labels, reduced excessive spacing between media rows, and slightly increased card dimensions across desktop, tablet, and mobile layouts. Removed side gradient shadows from media rows and simplified row headings by removing their decorative sideline and category icons. Also improved the overall visual consistency of recommendation cards and fixed a Watchlist TypeScript compatibility issue affecting manga media-type comparisons.",
+    "version": "2.3.4",
+    "images": [
+      "https://media1.tenor.com/m/4YTjRxSHwsoAAAAd/shinobu-shinobu-kochou.gif",
+      "https://media1.tenor.com/m/B0RZ0FU1kTQAAAAC/man-chainsaw.gif"
+    ]
   }
 ]
