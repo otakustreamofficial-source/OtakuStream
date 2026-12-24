@@ -119,5 +119,18 @@
       "https://media1.tenor.com/m/4YTjRxSHwsoAAAAd/shinobu-shinobu-kochou.gif",
       "https://media1.tenor.com/m/B0RZ0FU1kTQAAAAC/man-chainsaw.gif"
     ]
+  },
+    {
+    "id": 13,
+    "title": "Major rework!",
+    "category": "improvement",
+    "date": "2026-12-24",
+    "description": "OtakuStream gets its one of the first major rework for Navbar, Herobanner, Trailler Card, MediaRow, MediaCard, New download page, StateCard. We hope you love this improvement! With Love By OtakuStream!❤️❤️",
+    "version": "2.3.5",
+    "images": [
+      "https://media.tenor.com/mV5PS5JKRYAAAAAM/ishowspeed-speed-meme.gif",
+      "https://media.tenor.com/q63zC0DgjDYAAAAM/ishowspeed-speed.gif"
+
+    ]
   }
 ]
